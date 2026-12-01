@@ -34,7 +34,7 @@ jobs:
       contents: read
       actions: read
       pull-requests: read
-    uses: xcwds/xcwds/.github/workflows/agent-followup.yml@main
+    uses: xcwds/xcwds/.github/workflows/agent-followup.yml@f7dbdf698227f724c3e28958b780976fe53621c2 # main
     secrets:
       AGENT_APP_PRIVATE_KEY: ${{ secrets.AGENT_APP_PRIVATE_KEY }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
