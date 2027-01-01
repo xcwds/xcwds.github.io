@@ -168,12 +168,14 @@
 						</a>
 					</div>
 					<!-- In the fragment, so the link never reaches a server (#211). -->
+					<!-- eslint-disable svelte/no-navigation-without-resolve -- resolve() plus a fragment -->
 					<a
 						href="{resolve('/utils/qr')}{qrFragment(cleaned)}"
 						class="{button} flex min-h-11 items-center justify-center"
 					>
 						Show as QR code
 					</a>
+					<!-- eslint-enable svelte/no-navigation-without-resolve -->
 					{#if trackingKept}
 						<p class="text-sm text-amber-800 dark:text-amber-300">
 							{trackingKept} known tracking {trackingKept === 1 ? 'param is' : 'params are'} still in
